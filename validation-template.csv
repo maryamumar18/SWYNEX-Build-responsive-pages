@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 24 Services show,All 24 services showed,Pass,test1 - NORMAL.png
+T02,Missing or empty input,Message that information is missing,Information was missing as expected,Pass,test2 - MISSING.png
+T03,Constraint violation,Message that price or duration is not valid,Message was received,Pass,test3 - INVALID.png

@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #1e4e8c;
+  color: #ffffff;
+}
+
+header,
+main,
+footer {
+  padding: 16px;
+}
+
+header {
+  background: white;
+  color: #1e4e8c;
+}
+
+header a {
+  color: #1e4e8c;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+  color: #1e4e8c;
+}
+
+nav a {
+  margin-right: 16px;
+}
+
+main a {
+  color: white;
+  font-weight: bold;
+}
+
+.card {
+  background: white;
+  color: #1f2933;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+#list{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+}
